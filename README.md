@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/aryan14-ux/leetcode-solution/tree/master/0004-median-of-two-sorted-arrays) |
 | [0055-jump-game](https://github.com/aryan14-ux/leetcode-solution/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/aryan14-ux/leetcode-solution/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/aryan14-ux/leetcode-solution/tree/master/0078-subsets) |
 | [0239-sliding-window-maximum](https://github.com/aryan14-ux/leetcode-solution/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aryan14-ux/leetcode-solution/tree/master/0240-search-a-2d-matrix-ii) |
