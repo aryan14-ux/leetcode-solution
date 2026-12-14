@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/aryan14-ux/leetcode-solution/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/aryan14-ux/leetcode-solution/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/aryan14-ux/leetcode-solution/tree/master/0078-subsets) |
+| [0135-candy](https://github.com/aryan14-ux/leetcode-solution/tree/master/0135-candy) |
 | [0239-sliding-window-maximum](https://github.com/aryan14-ux/leetcode-solution/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aryan14-ux/leetcode-solution/tree/master/0240-search-a-2d-matrix-ii) |
 | [0321-create-maximum-number](https://github.com/aryan14-ux/leetcode-solution/tree/master/0321-create-maximum-number) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/aryan14-ux/leetcode-solution/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/aryan14-ux/leetcode-solution/tree/master/0135-candy) |
 | [0321-create-maximum-number](https://github.com/aryan14-ux/leetcode-solution/tree/master/0321-create-maximum-number) |
 | [0410-split-array-largest-sum](https://github.com/aryan14-ux/leetcode-solution/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/aryan14-ux/leetcode-solution/tree/master/0435-non-overlapping-intervals) |
